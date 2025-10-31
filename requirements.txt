@@ -1,0 +1,22 @@
+# Web Scraping Requirements for 1mg.com
+
+# Core dependencies
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+lxml>=5.0.0
+
+# Anti-bot protection bypass
+cloudscraper>=1.2.71
+
+# Browser automation (choose one or both)
+selenium>=4.15.0
+webdriver-manager>=4.0.0  # Auto-manages ChromeDriver
+
+# Modern browser automation (recommended)
+playwright>=1.40.0
+
+# Data handling
+pandas>=2.0.0  # Optional: for advanced data manipulation
+
+# Utilities
+requests-toolbelt>=1.0.0
